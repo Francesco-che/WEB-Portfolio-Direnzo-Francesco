@@ -1132,3 +1132,210 @@ img {
 .timeline-card > .timeline-desc:last-child {
   margin-bottom: 0;
 }
+/* =====================================================================
+   11. SKILLS & IDIOMAS (3 bloques amplios)
+   ===================================================================== */
+.skills-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 56px;
+}
+
+.skills-stack > .section-header {
+  margin-bottom: 0;
+}
+
+/* Bloque 1: Idiomas (2 tarjetas rectangulares amplias) */
+.langs-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+@media (min-width: 768px) {
+  .langs-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.lang-card {
+  border-radius: 20px;
+  padding: 24px;
+}
+
+@media (min-width: 640px) {
+  .lang-card {
+    padding: 28px;
+  }
+}
+
+.lang-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.lang-identity {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.flag-card {
+  border-radius: 3px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.14);
+  flex-shrink: 0;
+}
+
+.lang-name {
+  font-family: var(--font-heading);
+  font-size: 1.12rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.lang-sub {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.lang-track {
+  height: 8px;
+  border-radius: var(--radius-pill);
+  background: color-mix(in srgb, var(--text) 10%, transparent);
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+
+.lang-fill {
+  height: 100%;
+  width: 0;
+  border-radius: var(--radius-pill);
+  background: linear-gradient(90deg, var(--accent), var(--accent-2));
+  transition: width 0.9s var(--ease-smooth);
+}
+
+.cefr-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin-bottom: 18px;
+  text-align: center;
+}
+
+@media (min-width: 640px) {
+  .cefr-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.cefr-cell {
+  padding: 9px 6px;
+  border-radius: 8px;
+  border: 1px solid var(--glass-border);
+  background: color-mix(in srgb, var(--bg) 32%, transparent);
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.cefr-label {
+  display: block;
+  font-size: 0.64rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  margin-bottom: 2px;
+}
+
+.lang-note {
+  padding-top: 12px;
+  border-top: 1px solid var(--glass-border);
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+/* Bloque 2: Skills Técnicas (2x2) */
+.tech-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+@media (min-width: 768px) {
+  .tech-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+  }
+}
+
+.skill-card {
+  border-radius: 18px;
+  padding: 24px;
+}
+
+.skill-card-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.skill-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.skill-icon.is-flutter {
+  background: color-mix(in srgb, var(--cat-flutter) 18%, transparent);
+  color: var(--cat-flutter);
+}
+
+.skill-icon.is-java {
+  background: color-mix(in srgb, var(--cat-java) 18%, transparent);
+  color: var(--cat-java);
+}
+
+.skill-icon.is-sql {
+  background: color-mix(in srgb, var(--cat-sql) 18%, transparent);
+  color: var(--cat-sql);
+}
+
+.skill-icon.is-web {
+  background: color-mix(in srgb, var(--cat-web) 18%, transparent);
+  color: var(--cat-web);
+}
+
+.skill-card-title {
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+/* Bloque 3: Skills Personales (3x2) */
+.soft-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+@media (min-width: 640px) {
+  .soft-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .soft-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.soft-card {
+  border-radius: var(--radius-md);
+  padding: 20px;
+}
