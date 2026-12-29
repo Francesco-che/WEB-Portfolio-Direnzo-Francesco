@@ -1,0 +1,151 @@
+/* =====================================================================
+   TOKENS GLOBALES DEL PORTFOLIO (Variables CSS editables)
+   ---------------------------------------------------------------------
+   Cambia aquí colores, tipografías, radios, tamaños o intensidad del
+   efecto Glassmorphism y se actualizará automáticamente toda la web.
+   ===================================================================== */
+
+:root {
+  /* -------------------------------------------------------------------
+     1. TIPOGRAFÍAS
+     ------------------------------------------------------------------- */
+  --font-heading: 'Montserrat', system-ui, -apple-system, sans-serif;
+  --font-body: 'DM Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* -------------------------------------------------------------------
+     2. GEOMETRÍA, RADIOS Y MAQUETACIÓN
+     ------------------------------------------------------------------- */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-xl: 24px;
+  --radius-pill: 999px;
+
+  --container-max: 1200px;
+  --header-h: 72px;
+  --section-py: 96px;
+  --section-py-mobile: 72px;
+
+  /* -------------------------------------------------------------------
+     3. EFECTO GLASSMORPHISM (ajusta desenfoque y saturación aquí)
+     ------------------------------------------------------------------- */
+  --glass-blur: 18px;
+  --glass-blur-strong: 20px;
+  --glass-saturate: 165%;
+  --glass-saturate-strong: 170%;
+
+  /* -------------------------------------------------------------------
+     4. TRANSICIONES
+     ------------------------------------------------------------------- */
+  --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 0.18s ease;
+  --transition-base: 0.25s ease;
+  --transition-slow: 0.65s var(--ease-smooth);
+
+  /* -------------------------------------------------------------------
+     5. COLORES SEMÁNTICOS POR CATEGORÍA DE PROYECTO
+     ------------------------------------------------------------------- */
+  --cat-flutter: #0284c7;
+  --cat-java: #d97706;
+  --cat-sql: #0d9488;
+  --cat-web: #cb4b16;
+
+  /* -------------------------------------------------------------------
+     6. CAPAS (z-index)
+     ------------------------------------------------------------------- */
+  --z-ambient: 0;
+  --z-content: 10;
+  --z-drawer: 90;
+  --z-header: 100;
+  --z-modal: 200;
+  --z-toast: 300;
+  --z-skip: 999;
+}
+
+/* =====================================================================
+   TEMA CLARO POR DEFECTO: Solarized Arena (versión v5_calido)
+   ===================================================================== */
+[data-theme="light"] {
+  --bg: #fdf6e3;
+  --bg-elevated: #f8f0da;
+  --surface: #f0e9d6;
+  --surface-2: #e9e1cf;
+  --text: #2e3c42;
+  --text-muted: #586e75;
+  --border: #d5c9a8;
+
+  --accent: #268bd2;
+  --accent-2: #cb4b16;
+  --accent-text: #ffffff;
+  --accent-soft: rgba(38, 139, 210, 0.14);
+
+  --ok: #557b00;
+  --warn: #b58900;
+  --danger: #dc322f;
+
+  --shadow-color: #4f4631;
+  --glow-1: #268bd2;
+  --glow-2: #cb4b16;
+
+  /* Superficies translúcidas Glassmorphism (claro) */
+  --glass-bg: color-mix(in srgb, var(--surface) 64%, transparent);
+  --glass-bg-strong: color-mix(in srgb, var(--bg-elevated) 84%, transparent);
+  --glass-border: color-mix(in srgb, var(--text) 13%, transparent);
+  --glass-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.65);
+  --glass-shadow: 0 12px 32px -12px color-mix(in srgb, var(--shadow-color) 20%, transparent);
+  --orb-opacity: 0.28;
+  --orb-3-opacity: 0.16;
+}
+
+/* ---------------------------------------------------------------------
+   ALTERNATIVA OPCIONAL: Solarized Arena (un poco menos cálido / piedra)
+   Para probarla, sustituye el bloque [data-theme="light"] superior por
+   estos valores (y cambia meta theme-color a #f6f4ee en index.html/main.js):
+
+   --bg: #f6f4ee;
+   --bg-elevated: #efede5;
+   --surface: #ece9e0;
+   --surface-2: #e4e0d5;
+   --border: #cdc8b9;
+   --accent: #227fc2;
+   --accent-2: #b8623d;
+   --accent-soft: rgba(34, 127, 194, 0.13);
+   --glow-1: #4da0d8;
+   --glow-2: #c58868;
+   --------------------------------------------------------------------- */
+
+/* =====================================================================
+   TEMA OSCURO: Midnight Nord
+   ===================================================================== */
+[data-theme="dark"] {
+  --bg: #181d26;
+  --bg-elevated: #1d232e;
+  --surface: #222936;
+  --surface-2: #2c3546;
+  --text: #e5ecf4;
+  --text-muted: #9aa8ba;
+  --border: #364154;
+
+  --accent: #7dd3fc;
+  --accent-2: #818cf8;
+  --accent-text: #0a1929;
+  --accent-soft: rgba(125, 211, 252, 0.14);
+
+  --ok: #34d399;
+  --warn: #fbbf24;
+  --danger: #fb7185;
+
+  --shadow-color: #090c12;
+  --glow-1: #7dd3fc;
+  --glow-2: #818cf8;
+
+  /* Superficies translúcidas Glassmorphism (oscuro) */
+  --glass-bg: color-mix(in srgb, var(--surface) 58%, transparent);
+  --glass-bg-strong: color-mix(in srgb, var(--bg-elevated) 82%, transparent);
+  --glass-border: color-mix(in srgb, var(--text) 12%, transparent);
+  --glass-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  --glass-shadow: 0 16px 38px -12px rgba(0, 0, 0, 0.42);
+  --orb-opacity: 0.22;
+  --orb-3-opacity: 0.14;
+}
