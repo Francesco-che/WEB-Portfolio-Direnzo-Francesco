@@ -891,3 +891,89 @@ img {
 
 .diag-text      { fill: var(--text); }
 .diag-text-core { fill: var(--accent-text); }
+/* =====================================================================
+   8. ENCABEZADOS DE SECCIÓN Y CAJAS REUTILIZABLES
+   ===================================================================== */
+.section-header {
+  max-width: 660px;
+  margin-bottom: 44px;
+}
+
+.section-header-compact {
+  max-width: 620px;
+}
+
+.section-eyebrow {
+  font-size: 0.74rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--accent);
+  margin-bottom: 8px;
+}
+
+.section-title {
+  font-size: clamp(1.9rem, 3.6vw, 2.5rem);
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.section-sub {
+  font-size: 1rem;
+  color: var(--text-muted);
+}
+
+.block-heading {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+.card-pad-lg {
+  border-radius: var(--radius-lg);
+  padding: 24px;
+}
+
+@media (min-width: 640px) {
+  .card-pad-lg {
+    padding: 32px;
+  }
+}
+
+.inner-box {
+  padding: 16px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--glass-border);
+  background: color-mix(in srgb, var(--bg) 40%, transparent);
+}
+
+.body-lead {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  margin-bottom: 14px;
+}
+
+.body-muted {
+  font-size: 0.96rem;
+  color: var(--text-muted);
+  line-height: 1.65;
+}
+
+.item-index {
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--accent);
+  margin-bottom: 6px;
+}
+
+.item-title-sm {
+  font-size: 0.92rem;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.item-desc-xs {
+  font-size: 0.8rem;
+  line-height: 1.5;
+  color: var(--text-muted);
+}
