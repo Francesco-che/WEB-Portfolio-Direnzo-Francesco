@@ -191,3 +191,65 @@ img {
 .section-alt {
   background-color: color-mix(in srgb, var(--bg-elevated) 46%, transparent);
 }
+
+/* =====================================================================
+   3. CAPA AMBIENTAL GLASSMORPHISM (orbes difuminados fijos)
+   ===================================================================== */
+.ambient-layer {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-ambient);
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.ambient-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(100px);
+  opacity: var(--orb-opacity);
+  will-change: transform;
+  animation: driftOrb 22s ease-in-out infinite alternate;
+}
+
+.orb-1 {
+  width: 48vw;
+  height: 48vw;
+  max-width: 600px;
+  max-height: 600px;
+  background: var(--glow-1);
+  top: -140px;
+  left: -120px;
+}
+
+.orb-2 {
+  width: 44vw;
+  height: 44vw;
+  max-width: 540px;
+  max-height: 540px;
+  background: var(--glow-2);
+  bottom: -80px;
+  right: -120px;
+  animation-delay: -7s;
+}
+
+.orb-3 {
+  width: 30vw;
+  height: 30vw;
+  max-width: 380px;
+  max-height: 380px;
+  background: var(--glow-1);
+  top: 42%;
+  left: 38%;
+  opacity: var(--orb-3-opacity);
+  animation-delay: -13s;
+}
+
+@keyframes driftOrb {
+  0% {
+    transform: translate(0, 0) scale(1);
+  }
+  100% {
+    transform: translate(36px, -28px) scale(1.08);
+  }
+}
