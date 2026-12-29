@@ -1,0 +1,26 @@
+/* =====================================================================
+   STYLES.CSS — DISEÑO GLASSMORPHISM, LAYOUT RESPONSIVE Y ANIMACIONES
+   ---------------------------------------------------------------------
+   Depende de las variables globales definidas en css/tokens.css.
+   Estética: Glassmorphism sobrio y profesional, separadores rectos
+   (sin curvas/ondas SVG ni textura de ruido).
+
+   Índice de secciones:
+     1. Reset y base tipográfica
+     2. Utilidades y contenedores
+     3. Capa ambiental Glassmorphism (orbes suaves)
+     4. Superficies Glassmorphism
+     5. Botones, badges y chips
+     6. TopBar sticky, selector ES/EN y menú móvil
+     7. Hero híbrido (2 columnas, vídeo opcional, canvas y resumen)
+     8. Encabezados de sección y cajas reutilizables
+     9. Sobre mí
+    10. Experiencia & Formación (Timeline)
+    11. Skills & Idiomas (3 bloques amplios)
+    12. Proyectos (filtros, tarjetas mínimas y paginación)
+    13. Contacto y formulario validado
+    14. Footer
+    15. Modal de proyecto (vídeo demo bajo demanda)
+    16. Notificaciones Toast
+    17. Animaciones de aparición (scroll reveal) y prefers-reduced-motion
+   ===================================================================== */
