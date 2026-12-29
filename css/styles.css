@@ -289,3 +289,143 @@ img {
   border-color: color-mix(in srgb, var(--accent) 45%, transparent);
   transform: translateY(-3px);
 }
+
+/* =====================================================================
+   5. BOTONES, BADGES Y CHIPS
+   ===================================================================== */
+.btn-primary,
+.btn-glass {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-family: var(--font-heading);
+  border-radius: var(--radius-sm);
+  white-space: nowrap;
+  transition:
+    transform var(--transition-fast),
+    filter var(--transition-fast),
+    border-color var(--transition-fast),
+    color var(--transition-fast),
+    box-shadow var(--transition-fast);
+}
+
+.btn-primary {
+  background: var(--accent);
+  color: var(--accent-text);
+  border: 1px solid var(--accent);
+  font-weight: 700;
+}
+
+.btn-primary:hover:not(:disabled) {
+  filter: brightness(1.06);
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px -6px color-mix(in srgb, var(--accent) 55%, transparent);
+}
+
+.btn-glass {
+  background: var(--glass-bg);
+  color: var(--text);
+  border: 1px solid var(--glass-border);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  font-weight: 600;
+  box-shadow: var(--glass-highlight);
+}
+
+.btn-glass:hover:not(:disabled) {
+  border-color: var(--accent);
+  color: var(--accent);
+  transform: translateY(-1px);
+}
+
+.btn-lg {
+  padding: 12px 24px;
+  font-size: 0.9375rem;
+}
+
+.btn-sm {
+  padding: 7px 14px;
+  font-size: 0.78rem;
+}
+
+.btn-icon {
+  padding-inline: 18px;
+}
+
+.icon-circle-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-pill);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text);
+  flex-shrink: 0;
+}
+
+.icon-circle-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+/* Badges y etiquetas */
+.badge-soft,
+.badge-outline {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 11px;
+  border-radius: var(--radius-pill);
+  font-size: 0.72rem;
+  font-weight: 700;
+  line-height: 1.3;
+  white-space: nowrap;
+}
+
+.badge-soft {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.badge-outline {
+  border: 1px solid var(--glass-border);
+  color: var(--text-muted);
+}
+
+.chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: 7px;
+  border: 1px solid var(--glass-border);
+  background: color-mix(in srgb, var(--bg) 35%, transparent);
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.chip-lg {
+  padding: 6px 12px;
+  border-radius: 9px;
+  font-size: 0.78rem;
+  font-weight: 500;
+}
+
+/* Puntos de color por categoría */
+.cat-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.cat-dot.is-flutter { background: var(--cat-flutter); }
+.cat-dot.is-java    { background: var(--cat-java); }
+.cat-dot.is-sql     { background: var(--cat-sql); }
+.cat-dot.is-web     { background: var(--cat-web); }
