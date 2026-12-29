@@ -24,3 +24,39 @@
     16. Notificaciones Toast
     17. Animaciones de aparición (scroll reveal) y prefers-reduced-motion
    ===================================================================== */
+
+   /* =====================================================================
+   1. RESET Y BASE TIPOGRÁFICA
+   ===================================================================== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--header-h) + 16px);
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--text);
+  background-color: var(--bg);
+  overflow-x: hidden;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Bloquea el scroll de fondo cuando se abre el modal (clase añadida en JS) */
+body.modal-open {
+  overflow: hidden;
+}
+
+h1, h2, h3, h4, p, figure {
+  margin: 0;
+}
